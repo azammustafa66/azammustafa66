@@ -19,9 +19,9 @@
 import java.util.List;
 import java.util.Map;
 
-public class SoftwareEngineer {
+public class Azam {
     private final String name = "Azam Mustufa Didagur";
-    private final String role = "Software Engineer @ IBM";
+    private final String role = "Software Engineer";
     private final String location = "Bangalore, India 🇮🇳";
     private final String education = "B.E. in Computer Science & Engineering";
 
@@ -30,7 +30,7 @@ public class SoftwareEngineer {
             "languages", List.of("Java", "Python", "SQL", "C++"),
             "frameworks", List.of("Spring Boot", "Spring Cloud", "Spring AI", "Hibernate"),
             "databases", List.of("PostgreSQL", "PGVector", "MySQL", "Neo4j", "Redis"),
-            "ai_and_data", List.of("RAG Pipelines", "Vector Stores", "Kafka", "ElasticSearch"),
+            "ai_and_data", List.of("RAG Pipelines", "Vector Stores", "Kafka"),
             "infrastructure", List.of("Docker", "Kubernetes", "AWS")
         );
     }

@@ -67,8 +67,6 @@ public class Azam {
 
 ### DevOps, Observability & Testing
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![ElasticSearch](https://img.shields.io/badge/ELK_Stack-005571?style=for-the-badge&logo=elasticsearch&logoColor=white)
 ![JUnit](https://img.shields.io/badge/JUnit5-25A162?style=for-the-badge&logo=junit5&logoColor=white)
 
 </div>
@@ -77,12 +75,12 @@ public class Azam {
 
 ## 📂 Featured Projects
 
+- **NSE Filings RAG** &nbsp;`Java · Spring Boot · Python · Gemini API · BM25`
+  Built a question-answering system over Indian stock-exchange annual reports, with a Spring Boot fetch service and a Python retrieval service. The fetch service blocks SSRF and zip-slip and stores filings content-addressed by SHA-256. The retrieval service implements BM25 from scratch and fuses it with Gemini embeddings through Reciprocal Rank Fusion. Answers cite their source pages, and sending only the top 5 of 725 chunks cut per-query LLM input about 100x (~317K → 3.1K tokens).
 - **Orbit Net Social Networking Platform** &nbsp;`Java · Spring Boot · Spring Cloud · Kafka · Neo4j · K8s`
   Built a microservices-based social platform behind a Spring Cloud Gateway. Utilized Kafka for asynchronous post/notification event streams and modeled 1st/2nd degree connections in Neo4j to bypass heavy relational self-joins.
-
 - **Home Energy Tracker (GenAI Integration)** &nbsp;`Java · Spring Boot · Spring AI · Kafka · PostgreSQL · Spring Cloud`
   Architected a 7-service monitoring platform with an async ingestion pipeline streaming readings into an InfluxDB time-series database. Implemented a RAG-based insight service using Spring AI, Ollama, and PGVector for LLM-backed usage explanations.
-
 - **UPI Offline Mesh** &nbsp;`Java · Spring Boot · JPA/Hibernate · AES encryption`
   Developed a settlement backend for mesh-routed offline payments featuring AES encryption, duplicate detection, and robust idempotency.
 
